@@ -9,17 +9,11 @@ use Illuminate\View\View;
 
 class AuthController extends Controller
 {
-    /**
-     * Show the login form.
-     */
     public function showLogin(): View
     {
         return view('auth.login');
     }
 
-    /**
-     * Authenticate the user.
-     */
     public function login(Request $request): RedirectResponse
     {
         $credentials = $request->validate([
@@ -38,9 +32,6 @@ class AuthController extends Controller
         return redirect()->intended(route('conferences.index'));
     }
 
-    /**
-     * Log the user out.
-     */
     public function logout(Request $request): RedirectResponse
     {
         Auth::logout();

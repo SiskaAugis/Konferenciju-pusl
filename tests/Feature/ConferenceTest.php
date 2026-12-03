@@ -11,9 +11,6 @@ class ConferenceTest extends TestCase
 {
     use RefreshDatabase;
 
-    /**
-     * @return array<string, mixed>
-     */
     private function validData(array $overrides = []): array
     {
         return array_merge([
@@ -26,7 +23,6 @@ class ConferenceTest extends TestCase
         ], $overrides);
     }
 
-    // ---- Guest ------------------------------------------------------------
 
     public function test_guest_sees_conference_list_without_action_buttons(): void
     {
@@ -63,7 +59,6 @@ class ConferenceTest extends TestCase
         $this->assertDatabaseCount('conferences', 1);
     }
 
-    // ---- Administrator ----------------------------------------------------
 
     public function test_admin_sees_action_buttons(): void
     {

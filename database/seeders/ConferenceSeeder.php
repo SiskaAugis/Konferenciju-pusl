@@ -7,9 +7,6 @@ use Illuminate\Database\Seeder;
 
 class ConferenceSeeder extends Seeder
 {
-    /**
-     * Seed the conferences table.
-     */
     public function run(): void
     {
         $conferences = [

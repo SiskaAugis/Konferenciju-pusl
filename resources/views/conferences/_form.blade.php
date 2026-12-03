@@ -1,4 +1,3 @@
-{{-- Form fields shared by the create and edit pages. Expects an optional $conference. --}}
 @php($conference = $conference ?? new \App\Models\Conference())
 
 <div class="mb-3">

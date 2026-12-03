@@ -9,11 +9,6 @@ class Conference extends Model
 {
     use HasFactory;
 
-    /**
-     * The attributes that are mass assignable.
-     *
-     * @var list<string>
-     */
     protected $fillable = [
         'title',
         'description',
@@ -23,11 +18,6 @@ class Conference extends Model
         'participants_count',
     ];
 
-    /**
-     * The attributes that should be cast.
-     *
-     * @var array<string, string>
-     */
     protected $casts = [
         'date' => 'date',
         'participants_count' => 'integer',

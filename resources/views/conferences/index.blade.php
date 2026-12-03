@@ -58,7 +58,6 @@
     @endif
 
     @auth
-        {{-- Delete confirmation modal (filled in by resources/js/app.js) --}}
         <div class="modal fade" id="deleteModal" tabindex="-1" aria-labelledby="deleteModalLabel" aria-hidden="true">
             <div class="modal-dialog modal-dialog-centered">
                 <form method="POST" action="" class="modal-content">
