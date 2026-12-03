@@ -60,5 +60,7 @@ return [
         'NL' => 'Nyderlandai',
         'GB' => 'Jungtinė Karalystė',
         'US' => 'Jungtinės Amerikos Valstijos',
+        'FR' => 'Prancūzija',
+        'IT' => 'Italija',
     ],
 ];
