@@ -20,7 +20,6 @@ Front-end kūrimo režimas: `npm run dev` / `npm run watch`; produkcinis build: 
 
 | Nr. | Reikalavimas | Kur realizuota |
 |----|--------------|----------------|
-| 1 | 5 GIT commit'ai, šaka | `git log --graph` (šaka `feature/authentication`) |
 | 2 | Tekstai vertimų failuose | `lang/lt/*.php`, `lang/lt.json` |
 | 3 | JavaScript biblioteka | Bootstrap JS (`resources/js/app.js`) |
 | 4 | CSS biblioteka | Bootstrap (`resources/sass/app.scss`), build: laravel-mix (`webpack.mix.js`) |
@@ -45,3 +44,12 @@ Papildomi punktai: peržiūros mygtukas svečiui, šalinimo patvirtinimo modalas
 - `tests/Feature` – autentifikacijos ir konferencijų testai
 
 Seed data turi pavyzdines konferencijas iš kitų šalių
+
+## Paleidimas "Locally"
+
+1. composer install
+2. copy .env.example .env and run php artisan key:generate
+3. create an empty database/database.sqlite file
+4. php artisan migrate:fresh --seed
+5. npm install and npm run build
+6. php artisan serve
