@@ -5,7 +5,7 @@ return [
     'create_title' => 'Pridėti naują konferenciją',
     'edit_title' => 'Redaguoti konferenciją',
     'show_title' => 'Konferencijos informacija',
-    'empty' => 'Konferencijų kol kas nėra.',
+    'empty' => 'Konferencijų dar nėra. Pridėkite pirmąją.',    
     'past' => 'Įvyko',
     'participants' => 'Dalyvių: :count',
 
