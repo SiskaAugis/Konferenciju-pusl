@@ -43,3 +43,5 @@ Papildomi punktai: peržiūros mygtukas svečiui, šalinimo patvirtinimo modalas
 - `resources/views/conferences/` – `index`, `create`, `edit`, `_form` (bendri laukai), `show`
 - `database/migrations`, `database/seeders`, `database/factories`
 - `tests/Feature` – autentifikacijos ir konferencijų testai
+
+Seed data turi pavyzdines konferencijas iš kitų šalių
